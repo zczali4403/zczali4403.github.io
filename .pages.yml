@@ -20,8 +20,10 @@ content:
     view:
       primary: title
       fields: [title, date]
-      sort: date
-      order: desc
+      sort: [date]
+      default:
+        sort: date
+        order: desc
     fields:
       - name: title
         label: 标题
